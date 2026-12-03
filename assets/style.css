@@ -14,3 +14,5 @@ h1{font-size:clamp(28px,4.4vw,44px);line-height:1.15;margin:0 0 18px}h2{font-siz
 .nota{font-size:13px;color:#45607c;margin:0}
 footer{background:#0b2342;color:#cfe0ee;font-size:14px;padding:28px 0}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media(max-width:760px){.duas{grid-template-columns:1fr}.grande{display:none}}
+
+.marca img{height:44px;width:auto;display:block}
